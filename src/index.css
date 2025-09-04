@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@font-face {
+    font-family: 'Cabinet Grotesk';
+    src: url('/fonts/CabinetGrotesk-Variable.ttf') format('truetype');
+    font-weight: 100 900; /* variable font range */
+    font-style: normal;
+  }
+  .font-cabinet {
+    font-family: 'Cabinet Grotesk', sans-serif;
+  }
+
+  @font-face {
+    font-family: 'Sligoil Micro';
+    src: url('/fonts/Sligoil-Micro.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  .font-sligoil {
+    font-family: 'Sligoil Micro', sans-serif;
+  }
+
+  @font-face {
+    font-family: 'Clash Display';
+    src: url('/fonts/ClashDisplay-Variable.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  .font-clash {
+    font-family: 'Clash Display', sans-serif;
+  }
+    
+    
+
+  
